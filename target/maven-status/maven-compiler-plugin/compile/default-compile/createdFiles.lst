@@ -1,0 +1,8 @@
+com\runningcoach\dao\UsuarioDAO.class
+com\runningcoach\util\PruebaConexion.class
+com\runningcoach\resources\JakartaEE10Resource.class
+com\runningcoach\modelo\Usuario.class
+com\runningcoach\util\PruebaRegistro.class
+com\runningcoach\util\ConexionBD.class
+com\runningcoach\JakartaRestConfiguration.class
+com\runningcoach\controlador\UsuarioServlet.class
